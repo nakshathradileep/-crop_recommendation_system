@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Crop Recommendation System Using Machine Learning
 
 ## Project Description
@@ -44,3 +45,6 @@ Random Forest Classifier
 - app.py – Streamlit application
 - crop_recommendation_model.pkl – Trained ML model
 - requirements.txt – Project dependencies
+=======
+# -crop_recommendation_system
+>>>>>>> c343b62c48f9f006134516c2441aed62cbbdf12d
